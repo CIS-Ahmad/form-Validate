@@ -1,0 +1,74 @@
+#registrationForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: auto;
+  justify-content: center;
+  width: 60%;
+}
+
+h1 {
+  text-align: center;
+  margin-right: 200px;
+}
+
+.inputsFilds {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.FildGather {
+  width: 80%;
+}
+
+input {
+  display: flex;
+  justify-self: start;
+  margin: 10px 0px;
+  width: 700px;
+  height: 50px;
+  font-size: 30px;
+  border: 3px black solid;
+}
+
+label {
+  margin: 10px 0px;
+  font-size: 30px;
+  color: gray;
+  font-weight: bold;
+  justify-self: start;
+}
+
+.errorMessage {
+  display: none;
+  margin: 10px 0px;
+  font-size: 20px;
+  color: red;
+  font-weight: bold;
+  text-align: center;
+}
+
+#fildesRequired {
+  text-align: center;
+  color: red;
+  margin-right: 200px;
+}
+
+button {
+  margin: auto;
+  margin-left: 270px;
+  width: 150px;
+  height: 30px;
+  font-weight: bold;
+  font-size: 20px;
+  background-color: gray;
+  color: white;
+}
+
+button:hover {
+  transform: translateY(-5px);
+}
+button:active {
+  background-color: black;
+}
