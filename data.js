@@ -63,6 +63,6 @@ export const fildesData = [
     isrequired: true,
     errorMessage:
       "Bio myst contain only lowercase letters,underscores,hyphens and be 8 - 50 characters",
-    pattern: "^[a-z _\\-]{8,50}$",
+    pattern: "^[a-z _\\-]{8,50}$",  
   },
 ];
